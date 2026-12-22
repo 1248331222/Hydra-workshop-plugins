@@ -1,0 +1,97 @@
+name: 插件提交
+description: 向九头蛇工坊提交新插件或更新已收录的插件
+title: "[插件提交] "
+labels: ["plugin-submission"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 类型
+      options:
+        - 新插件
+        - 更新已收录的插件
+    validations:
+      required: true
+  - type: input
+    id: id
+    attributes:
+      label: 插件 ID（plugin.json 中的 id）
+      placeholder: com.example.myplugin
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: 插件名称
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 版本号
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: versionCode
+    attributes:
+      label: 版本代码（整数，比上一版大）
+      placeholder: "2"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 一句话介绍插件的功能
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: 作者
+    validations:
+      required: true
+  - type: input
+    id: download
+    attributes:
+      label: 安装包下载地址（zip，必须可公开下载）
+      description: 推荐上传到本仓库或你自己仓库的 Releases 后填写链接。
+    validations:
+      required: true
+  - type: input
+    id: icon
+    attributes:
+      label: 图标地址（可选，png）
+      description: 也可以在评论里附上图片。
+  - type: textarea
+    id: permissions
+    attributes:
+      label: 用到的权限
+      description: 逐项列出，例如 ADB shell、Fastboot、网络访问、文件读写。
+    validations:
+      required: true
+  - type: input
+    id: min_version
+    attributes:
+      label: 所需的最低九头蛇版本（可选）
+      description: 仅当插件使用了九头蛇增强版独有接口（例如 dioxamine.ui）时填写。
+  - type: textarea
+    id: changelog
+    attributes:
+      label: 更新说明（可选）
+  - type: input
+    id: homepage
+    attributes:
+      label: 主页或源码地址（可选）
+  - type: textarea
+    id: notes
+    attributes:
+      label: 给审核者的说明（可选）
+      description: 例如风险提示、测试机型。
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: 承诺
+      options:
+        - label: 我确认插件不包含恶意代码、不收集用户数据，并已如实声明权限与风险。
+          required: true
