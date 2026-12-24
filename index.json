@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-22T13:10:00Z",
+  "updated": "2026-12-24T12:57:23Z",
   "count": 2,
   "plugins": [
     {
@@ -40,11 +40,11 @@
           "storage"
         ]
       },
-      "version": "0.2.0",
-      "versionCode": 5,
-      "download": "https://raw.githubusercontent.com/1248331222/Hydra-workshop-plugins/main/plugins/com.hydra.workshop_reviewer/0.2.0-vc5/com.hydra.workshop_reviewer-0.2.0-vc5.zip",
+      "version": "0.2.1",
+      "versionCode": 6,
+      "download": "https://raw.githubusercontent.com/1248331222/Hydra-workshop-plugins/main/plugins/com.hydra.workshop_reviewer/0.2.1-vc6/com.hydra.workshop_reviewer-0.2.1-vc6.zip",
       "homepage": "https://github.com/1248331222/Hydra-workshop-plugins",
-      "changelog": "上传功能：不关联已有提交时自动创建 plugin-submission 提交 Issue；修复无 crypto.subtle 时无法计算 SHA-256。"
+      "changelog": "修复上传后不进入待审核的问题：上传页「关联到已有提交」只列出待审核提交；已处理提交的详情页不再显示上传入口；自动创建提交时不再关联已通过或已关闭的旧提交；重复上传已收录版本会明确提示。"
     }
   ]
 }
